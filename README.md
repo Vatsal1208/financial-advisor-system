@@ -58,8 +58,8 @@ python main.py
 ## Project Structure
 ```
 your-project/
-├── .env                 ← your credentials (never shared)
-├── .env.example         ← template for others to set up
+├── .env                 ← your credentials
+├── .env.example         ← template
 ├── .gitignore
 ├── database.py
 ├── entry_model.py
